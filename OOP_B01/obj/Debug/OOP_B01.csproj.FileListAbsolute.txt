@@ -1,0 +1,8 @@
+C:\Users\Admin\source\repos\OOP_B01\OOP_B01\bin\Debug\OOP_B01.exe.config
+C:\Users\Admin\source\repos\OOP_B01\OOP_B01\bin\Debug\OOP_B01.exe
+C:\Users\Admin\source\repos\OOP_B01\OOP_B01\bin\Debug\OOP_B01.pdb
+C:\Users\Admin\source\repos\OOP_B01\OOP_B01\obj\Debug\OOP_B01.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\OOP_B01\OOP_B01\obj\Debug\OOP_B01.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\OOP_B01\OOP_B01\obj\Debug\OOP_B01.exe
+C:\Users\Admin\source\repos\OOP_B01\OOP_B01\obj\Debug\OOP_B01.pdb
+C:\Users\Admin\source\repos\OOP_B01\OOP_B01\obj\Debug\OOP_B01.exe.config
